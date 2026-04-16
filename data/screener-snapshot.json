@@ -1,0 +1,9 @@
+{
+  "benchmarkSymbol": "BIST100_SYNTHETIC",
+  "benchmarkName": "BIST 100",
+  "asOf": 0,
+  "rowCount": 0,
+  "columns": ["Sembol","Şirket","Fiyat","Günlük Değişim","RSI","MACD","Hacim Artışı","Göreceli Güç","Momentum Skoru","F/K","PD/DD","Temettü Verimi"],
+  "rows": [],
+  "warnings": ["Statik snapshot bu yayında geçici placeholder verisiyle başlatıldı."]
+}
